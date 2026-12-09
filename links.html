@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>dxrival — Links</title>
+    <meta name="description" content="All dxrival links in one place: stream Ragin', Money To The Grave, High School Hate and more on Spotify, Apple Music, YouTube and SoundCloud. Independent alternative artist from Syracuse, NY." />
+    <meta property="og:title" content="dxrival — Links" />
+    <meta property="og:description" content="Stream Ragin', Money To The Grave and more. Independent alternative artist from Syracuse, NY." />
+    <meta property="og:type" content="profile" />
+    <meta property="og:image" content="https://image-cdn-ak.spotifycdn.com/image/ab67616100005174cf0e9c0b2560685df172feba" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #0a0a0b;
+        --bg-raise: #131315;
+        --bg-card: #17171a;
+        --line: #26262b;
+        --ink: #f2f1ec;
+        --ink-dim: #a7a49c;
+        --ink-faint: #6f6c66;
+        --accent: #e5322d;
+        --accent-ink: #ff5a52;
+        --radius: 14px;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+        min-height: 100vh;
+      }
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background: radial-gradient(560px 320px at 50% -80px, rgba(229, 50, 45, 0.16), transparent 70%);
+        pointer-events: none;
+      }
+      ::selection { background: var(--accent); color: #fff; }
+      a { color: inherit; }
+      .page {
+        position: relative;
+        max-width: 520px;
+        margin: 0 auto;
+        padding: 28px 18px 48px;
+      }
+      .topbar { display: flex; justify-content: flex-end; margin-bottom: 10px; }
+      .share-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        min-height: 40px;
+        padding: 8px 16px;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        background: var(--bg-raise);
+        color: var(--ink);
+        font: inherit;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .share-btn svg { width: 16px; height: 16px; }
+      .share-btn:hover, .share-btn:focus-visible { border-color: var(--accent); }
+      .share-btn:active { transform: scale(0.97); }
+      .profile { text-align: center; padding: 10px 0 4px; }
+      .avatar {
+        width: 112px;
+        height: 112px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid var(--line);
+        box-shadow: 0 0 0 6px rgba(229, 50, 45, 0.12), 0 18px 36px rgba(0,0,0,0.55);
+      }
+      .name {
+        font-family: "Anton", "Archivo", sans-serif;
+        font-size: 44px;
+        line-height: 1;
+        margin: 18px 0 0;
+        text-transform: lowercase;
+      }
+      .name .x { color: var(--accent); }
+      .tagline { margin: 8px 0 0; color: var(--ink-dim); font-size: 15px; font-weight: 500; }
+      .socials {
+        display: flex;
+        justify-content: center;
+        gap: 22px;
+        margin: 22px 0 6px;
+      }
+      .socials a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        color: var(--ink);
+        text-decoration: none;
+      }
+      .socials svg { width: 30px; height: 30px; fill: currentColor; }
+      .socials a:hover, .socials a:focus-visible { color: var(--accent-ink); }
+      .socials a:active { transform: scale(0.94); }
+      .cards { display: grid; gap: 14px; margin-top: 24px; }
+      .card {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 10px 14px 10px 10px;
+        background: var(--bg-card);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        text-decoration: none;
+        min-height: 76px;
+        transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+      }
+      .card:hover, .card:focus-visible { border-color: var(--accent); background: #1d1d20; }
+      .card:active { transform: scale(0.985); }
+      .card img.art {
+        width: 56px;
+        height: 56px;
+        border-radius: 8px;
+        object-fit: cover;
+        flex: none;
+        background: var(--bg-raise);
+      }
+      .card .tile {
+        width: 56px;
+        height: 56px;
+        border-radius: 8px;
+        flex: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--bg-raise);
+        border: 1px solid var(--line);
+        color: var(--accent-ink);
+      }
+      .card .tile svg { width: 26px; height: 26px; fill: currentColor; }
+      .card .meta { flex: 1; min-width: 0; text-align: center; }
+      .card .title { font-size: 17px; font-weight: 700; line-height: 1.25; }
+      .card .sub { color: var(--ink-dim); font-size: 13.5px; margin-top: 2px; }
+      .card .chev { color: var(--ink-faint); font-size: 20px; flex: none; line-height: 1; }
+      .card.soon { cursor: default; border-style: dashed; }
+      .card.soon:hover { border-color: var(--line); background: var(--bg-card); }
+      .soon-badge {
+        display: inline-block;
+        padding: 2px 9px;
+        border-radius: 999px;
+        border: 1px solid var(--accent);
+        color: var(--accent-ink);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        vertical-align: 2px;
+        margin-left: 8px;
+        white-space: nowrap;
+      }
+      footer { margin-top: 36px; text-align: center; color: var(--ink-faint); font-size: 13.5px; }
+      footer a { color: var(--ink-dim); font-weight: 600; text-decoration: none; }
+      footer a:hover { color: var(--accent-ink); }
+      footer p { margin: 0 0 4px; }
+      .toast {
+        position: fixed;
+        left: 50%;
+        bottom: calc(22px + env(safe-area-inset-bottom));
+        transform: translate(-50%, 16px);
+        background: var(--bg-raise);
+        border: 1px solid var(--line);
+        color: var(--ink);
+        padding: 10px 18px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 600;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.2s ease, transform 0.2s ease;
+      }
+      .toast.show { opacity: 1; transform: translate(-50%, 0); }
+      @media (prefers-reduced-motion: reduce) {
+        .card, .share-btn, .toast { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="i-spotify" viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.5 17.3a.75.75 0 0 1-1 .25c-2.8-1.7-6.3-2.1-10.4-1.1a.75.75 0 1 1-.4-1.5c4.5-1 8.3-.6 11.4 1.3.35.2.45.7.4 1.05zm1.5-3.9a.94.94 0 0 1-1.3.3c-3.2-2-8-2.6-11.8-1.4a.94.94 0 0 1-.6-1.8c4.4-1.3 9.7-.7 13.4 1.6.4.25.5.85.3 1.3zm.1-4c-3.8-2.3-10-3-13.7-1.7a1.13 1.13 0 0 1-.7-2.1c4.3-1.5 11.2-.8 15.6 1.9a1.13 1.13 0 0 1-1.2 1.9z"/></symbol>
+        <symbol id="i-apple" viewBox="0 0 24 24"><path d="M23.9 12.9c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.9-1.6 0-3.1 1-4 2.4-1.7 2.9-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.7zM20.2 5.6c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.9-1 3 1 .1 2.1-.6 2.8-1.4z"/></symbol>
+        <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+        <symbol id="i-soundcloud" viewBox="0 0 24 24"><path d="M1.175 9.225c-.088 0-.173.007-.258.021-.052.008-.1.037-.13.08-.038.056-.057.123-.057.196v5.022c0 .073.02.14.057.196.03.043.078.072.13.08.085.014.17.021.258.021.088 0 .173-.007.258-.021.052-.008.1-.037.13-.08.038-.056.057-.123.057-.196V9.522c0-.073-.02-.14-.057-.196-.03-.043-.078-.072-.13-.08-.085-.014-.17-.021-.258-.021zm2.1-1.35c-.088 0-.173.008-.258.022-.052.009-.1.038-.13.082-.038.056-.057.124-.057.197v6.368c0 .073.02.14.057.197.03.044.078.073.13.082.085.014.17.022.258.022.088 0 .173-.008.258-.022.052-.009.1-.038.13-.082.038-.057.057-.124.057-.197V8.176c0-.073-.02-.14-.057-.197-.03-.044-.078-.073-.13-.082-.085-.014-.17-.022-.258-.022zm2.1-1.05c-.088 0-.173.008-.258.022-.052.009-.1.038-.13.082-.038.056-.057.124-.057.197v8.418c0 .073.02.14.057.197.03.044.078.073.13.082.085.014.17.022.258.022.088 0 .173-.008.258-.022.052-.009.1-.038.13-.082.038-.057.057-.124.057-.197V7.126c0-.073-.02-.14-.057-.197-.03-.044-.078-.073-.13-.082-.085-.014-.17-.022-.258-.022zm2.1-.6c-.088 0-.173.008-.258.022-.052.009-.1.038-.13.082-.038.056-.057.124-.057.197v9.018c0 .073.02.14.057.197.03.044.078.073.13.082.085.014.17.022.258.022.088 0 .173-.008.258-.022.052-.009.1-.038.13-.082.038-.057.057-.124.057-.197V6.526c0-.073-.02-.14-.057-.197-.03-.044-.078-.073-.13-.082-.085-.014-.17-.022-.258-.022zm9.975 2.25c-.61 0-1.19.13-1.71.36-.22-.5-.55-.94-.96-1.29-.64-.55-1.47-.87-2.37-.87-.43 0-.84.07-1.22.2-.12.04-.19.15-.19.28v6.47c0 .13.11.24.24.24h7.21c1.24 0 2.25-1.01 2.25-2.25 0-1.98-1.61-3.57-3.27-3.57z"/></symbol>
+        <symbol id="i-instagram" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.88z"/></symbol>
+        <symbol id="i-share" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></symbol>
+        <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M21.7 5.3 16.9 2.6a1 1 0 0 0-1.2.4c-.9 1.2-2.2 2-3.7 2s-2.8-.8-3.7-2a1 1 0 0 0-1.2-.4L2.3 5.3a1 1 0 0 0-.5 1.3l1.6 3.7a1 1 0 0 0 1.3.5l1.3-.6V21a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V10.2l1.3.6a1 1 0 0 0 1.3-.5l1.6-3.7a1 1 0 0 0-.5-1.3z"/></symbol>
+        <symbol id="i-note" viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></symbol>
+      </defs>
+    </svg>
+
+    <main class="page">
+      <div class="topbar">
+        <button class="share-btn" id="shareBtn" type="button" data-goatcounter-click="share">
+          <svg aria-hidden="true"><use href="#i-share"/></svg>Share
+        </button>
+      </div>
+
+      <header class="profile">
+        <img class="avatar" src="https://image-cdn-ak.spotifycdn.com/image/ab67616100005174cf0e9c0b2560685df172feba" alt="dxrival" width="112" height="112" />
+        <h1 class="name">d<span class="x">x</span>rival</h1>
+        <p class="tagline">Independent alternative artist · Syracuse, NY</p>
+      </header>
+
+      <nav class="socials" aria-label="dxrival on social media">
+        <a href="https://music.apple.com/us/artist/dxrival/1437823145" target="_blank" rel="noopener" aria-label="dxrival on Apple Music" data-goatcounter-click="social-apple"><svg aria-hidden="true"><use href="#i-apple"/></svg></a>
+        <a href="https://open.spotify.com/artist/55nUG07OmTykl90oCq4ZWI" target="_blank" rel="noopener" aria-label="dxrival on Spotify" data-goatcounter-click="social-spotify"><svg aria-hidden="true"><use href="#i-spotify"/></svg></a>
+        <a href="https://www.youtube.com/@dxrival" target="_blank" rel="noopener" aria-label="dxrival on YouTube" data-goatcounter-click="social-youtube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a>
+        <a href="https://soundcloud.com/dxrival" target="_blank" rel="noopener" aria-label="dxrival on SoundCloud" data-goatcounter-click="social-soundcloud"><svg aria-hidden="true"><use href="#i-soundcloud"/></svg></a>
+        <a href="https://www.instagram.com/dxrival" target="_blank" rel="noopener" aria-label="dxrival on Instagram" data-goatcounter-click="social-instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      </nav>
+
+      <div class="cards">
+        <a class="card" href="https://open.spotify.com/album/63O0JSqWMAGHfmlvDjBUyO" target="_blank" rel="noopener" data-goatcounter-click="card-ragin">
+          <img class="art" src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e7528fd9cfff6871af6ce87a" alt="Ragin' artwork" width="56" height="56" loading="lazy" />
+          <span class="meta">
+            <span class="title">Ragin&rsquo;</span>
+            <span class="sub">Album · dxrival</span>
+          </span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a>
+
+        <a class="card" href="https://music.apple.com/us/album/money-to-the-grave-single/1735104079" target="_blank" rel="noopener" data-goatcounter-click="card-money-to-the-grave">
+          <img class="art" src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0235ac6661baf3381d116d2736" alt="Money To The Grave artwork" width="56" height="56" loading="lazy" />
+          <span class="meta">
+            <span class="title">Money To The Grave</span>
+            <span class="sub">Apple Music · dxrival</span>
+          </span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a>
+
+        <a class="card" href="https://open.spotify.com/track/3qbKPOZ7yh5BPlCMd9SZzU" target="_blank" rel="noopener" data-goatcounter-click="card-high-school-hate">
+          <img class="art" src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fd716c27ac5ebb3e551b1278" alt="High School Hate artwork" width="56" height="56" loading="lazy" />
+          <span class="meta">
+            <span class="title">High School Hate</span>
+            <span class="sub">feat. D.O. FLO &amp; JayCee · Spotify</span>
+          </span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a>
+
+        <a class="card" href="https://open.spotify.com/track/6wM0uvMofgOnaUusOFtFrw" target="_blank" rel="noopener" data-goatcounter-click="card-famous-prayer">
+          <img class="art" src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02082b7a0ca8acae332708f3ff" alt="Famous Prayer artwork" width="56" height="56" loading="lazy" />
+          <span class="meta">
+            <span class="title">Famous Prayer</span>
+            <span class="sub">Single · Spotify</span>
+          </span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a>
+
+        <a class="card" href="https://open.spotify.com/track/4smpg4qF1I4jDY53fcgj0K" target="_blank" rel="noopener" data-goatcounter-click="card-315">
+          <img class="art" src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e207d33302a0cb3f7be6bf23" alt="315 artwork" width="56" height="56" loading="lazy" />
+          <span class="meta">
+            <span class="title">315 (unmixed2020)</span>
+            <span class="sub">Single · Spotify</span>
+          </span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a>
+
+        <a class="card" href="https://dxrival.myspreadshop.com" target="_blank" rel="noopener" data-goatcounter-click="card-merch">
+          <span class="tile"><svg aria-hidden="true"><use href="#i-shirt"/></svg></span>
+          <span class="meta">
+            <span class="title">Shop merch</span>
+            <span class="sub">dxrival.myspreadshop.com</span>
+          </span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a>
+
+        <div class="card soon" aria-label="Run On, coming early 2027">
+          <span class="tile"><svg aria-hidden="true"><use href="#i-note"/></svg></span>
+          <span class="meta">
+            <span class="title">Run On<span class="soon-badge">Coming soon</span></span>
+            <span class="sub">New single · early 2027</span>
+          </span>
+        </div>
+      </div>
+
+      <footer>
+        <p><a href="https://dxrivall.github.io/" data-goatcounter-click="footer-site">dxrivall.github.io</a> — full site, bio &amp; releases</p>
+        <p>dxrival · Syracuse, NY</p>
+      </footer>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Link copied</div>
+
+    <script>
+      (function () {
+        var btn = document.getElementById("shareBtn");
+        var toast = document.getElementById("toast");
+        var toastTimer = null;
+        function showToast(msg) {
+          toast.textContent = msg;
+          toast.classList.add("show");
+          if (toastTimer) clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 2200);
+        }
+        btn.addEventListener("click", function () {
+          var url = "https://dxrivall.github.io/links.html";
+          if (navigator.share) {
+            navigator.share({ title: "dxrival — Links", text: "dxrival — all links", url: url }).catch(function () {});
+          } else if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(function () { showToast("Link copied"); }).catch(function () { showToast(url); });
+          } else {
+            showToast(url);
+          }
+        });
+      })();
+    </script>
+    <script>
+      /* Visit + click stats (GoatCounter — free, no cookies, no popup).
+         Set GC_CODE to the GoatCounter site code to turn stats on;
+         every card/social above already carries a data-goatcounter-click
+         name, so clicks show up per link in the dashboard. */
+      var GC_CODE = "";
+      if (GC_CODE) {
+        var s = document.createElement("script");
+        s.setAttribute("data-goatcounter", "https://" + GC_CODE + ".goatcounter.com/count");
+        s.async = true;
+        s.src = "//gc.zgo.at/count.js";
+        document.head.appendChild(s);
+      }
+    </script>
+  </body>
+</html>
