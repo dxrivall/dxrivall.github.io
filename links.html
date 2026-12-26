@@ -54,7 +54,7 @@
         margin: 0 auto;
         padding: 0 18px 48px;
       }
-      .topbar { display: flex; justify-content: flex-end; margin-bottom: 10px; }
+      .topbar { position:absolute; top:14px; left:14px; right:14px; display:flex; justify-content:flex-end; gap:8px; z-index:3; } .sub-btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:14px;background:rgba(60,8,4,.72);color:#fff;font-weight:600;text-decoration:none;font-size:16px} .share-btn{border-radius:14px!important;background:rgba(60,8,4,.72)!important;border:none!important;color:#fff!important;min-height:44px!important}
       .share-btn {
         display: inline-flex;
         align-items: center;
@@ -76,10 +76,10 @@
       .profile { text-align: center; padding: 0 0 4px; margin: 0 -18px; }
       .avatar {
         width: 100%;
-        height: 520px;
+        height: auto; aspect-ratio: 1320/960;
         max-height: 62vh;
         object-fit: cover;
-        object-position: center 30%;
+        object-position: center;
         display: block;
         -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
         mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
@@ -159,7 +159,7 @@
         margin-left: 8px;
         white-space: nowrap;
       }
-      .stores{display:flex;gap:8px;margin:-6px 4px 4px}.stores a{flex:1;text-align:center;padding:9px 4px;border:1px solid var(--line);border-radius:10px;background:var(--bg-raise);text-decoration:none;font-size:13px;font-weight:700}.stores a:hover{border-color:var(--accent);color:var(--accent-ink)}
+      .stores{display:flex;gap:8px;margin:-6px 4px 4px}.stores a{flex:1;text-align:center;padding:10px 2px;border:none;border-radius:12px;background:rgba(255,181,157,.16);color:#ffd9cc;text-decoration:none;font-size:13px;font-weight:700}.stores a:hover{border-color:var(--accent);color:var(--accent-ink)}
       footer { margin-top: 36px; text-align: center; color: var(--ink-faint); font-size: 13.5px; }
       footer a { color: var(--ink-dim); font-weight: 600; text-decoration: none; }
       footer a:hover { color: var(--accent-ink); }
@@ -201,14 +201,14 @@
     </svg>
 
     <main class="page">
-      <div class="topbar">
+      <div class="topbar"><a class="sub-btn" href="https://www.youtube.com/@dxrival?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
         <button class="share-btn" id="shareBtn" type="button" data-goatcounter-click="share">
-          <svg aria-hidden="true"><use href="#i-share"/></svg>Share
+          <svg aria-hidden="true"><use href="#i-share"/></svg aria-label="Share">
         </button>
       </div>
 
       <header class="profile">
-        <img class="avatar" src="https://image-cdn-ak.spotifycdn.com/image/ab67616100005174cf0e9c0b2560685df172feba" alt="dxrival" width="640" height="640" />
+        <img class="avatar" src="dx-hero.jpg" alt="dxrival" width="640" height="640" />
         <h1 class="name">d<span class="x">x</span>rival</h1>
         <p class="tagline">Independent alternative artist · Syracuse, NY</p>
       </header>
@@ -230,6 +230,7 @@
           </span>
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </a>
+        <div class="stores"><a href="https://open.spotify.com/album/63O0JSqWMAGHfmlvDjBUyO" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/album/ragin-radio-edit-single/1754274328" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=dxrival+Ragin" target="_blank" rel="noopener">YouTube</a><a href="https://soundcloud.com/search?q=dxrival%20Ragin" target="_blank" rel="noopener">SoundCloud</a></div>
 
         <a class="card" href="https://music.apple.com/us/album/money-to-the-grave-single/1735104079" target="_blank" rel="noopener" data-goatcounter-click="card-money-to-the-grave">
           <img class="art" src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0235ac6661baf3381d116d2736" alt="Money To The Grave artwork" width="56" height="56" loading="lazy" />
@@ -239,6 +240,7 @@
           </span>
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </a>
+        <div class="stores"><a href="https://open.spotify.com/search/dxrival%20Money%20To%20The%20Grave" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/album/money-to-the-grave-single/1735104079" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=dxrival+Money+To+The+Grave" target="_blank" rel="noopener">YouTube</a><a href="https://soundcloud.com/search?q=dxrival%20Money%20To%20The%20Grave" target="_blank" rel="noopener">SoundCloud</a></div>
 
         <a class="card" href="https://open.spotify.com/track/3qbKPOZ7yh5BPlCMd9SZzU" target="_blank" rel="noopener" data-goatcounter-click="card-high-school-hate">
           <img class="art" src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fd716c27ac5ebb3e551b1278" alt="High School Hate artwork" width="56" height="56" loading="lazy" />
@@ -248,6 +250,7 @@
           </span>
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </a>
+        <div class="stores"><a href="https://open.spotify.com/track/3qbKPOZ7yh5BPlCMd9SZzU" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/album/high-school-hate-feat-d-o-flo-jaycee-single/1688292036" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=dxrival+High+School+Hate" target="_blank" rel="noopener">YouTube</a><a href="https://soundcloud.com/search?q=dxrival%20High%20School%20Hate" target="_blank" rel="noopener">SoundCloud</a></div>
 
         <a class="card" href="https://open.spotify.com/track/6wM0uvMofgOnaUusOFtFrw" target="_blank" rel="noopener" data-goatcounter-click="card-famous-prayer">
           <img class="art" src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02082b7a0ca8acae332708f3ff" alt="Famous Prayer artwork" width="56" height="56" loading="lazy" />
@@ -257,6 +260,7 @@
           </span>
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </a>
+        <div class="stores"><a href="https://open.spotify.com/track/6wM0uvMofgOnaUusOFtFrw" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/album/famous-prayer-single/1712520601" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=dxrival+Famous+Prayer" target="_blank" rel="noopener">YouTube</a><a href="https://soundcloud.com/search?q=dxrival%20Famous%20Prayer" target="_blank" rel="noopener">SoundCloud</a></div>
 
         <a class="card" href="https://open.spotify.com/track/4smpg4qF1I4jDY53fcgj0K" target="_blank" rel="noopener" data-goatcounter-click="card-315">
           <img class="art" src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e207d33302a0cb3f7be6bf23" alt="315 artwork" width="56" height="56" loading="lazy" />
@@ -266,6 +270,7 @@
           </span>
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </a>
+        <div class="stores"><a href="https://open.spotify.com/track/4smpg4qF1I4jDY53fcgj0K" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/album/315-unmixed2020-single/1705552484" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=dxrival+315" target="_blank" rel="noopener">YouTube</a><a href="https://soundcloud.com/search?q=dxrival%20315" target="_blank" rel="noopener">SoundCloud</a></div>
 
         <a class="card" href="https://dxrival.myspreadshop.com" target="_blank" rel="noopener" data-goatcounter-click="card-merch">
           <span class="tile"><svg aria-hidden="true"><use href="#i-shirt"/></svg></span>
