@@ -17,15 +17,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
     <style>
       :root {
-        --bg: #0a0a0b;
-        --bg-raise: #131315;
-        --bg-card: #17171a;
-        --line: #26262b;
-        --ink: #f2f1ec;
-        --ink-dim: #a7a49c;
-        --ink-faint: #6f6c66;
-        --accent: #e5322d;
-        --accent-ink: #ff5a52;
+        --bg: #8f0d08;
+        --bg-raise: #a5140d;
+        --bg-card: #b11a12;
+        --line: rgba(255,190,170,.25);
+        --ink: #ffe9e2;
+        --ink-dim: #ffb9a6;
+        --ink-faint: #ff9d88;
+        --accent: #ffb59d;
+        --accent-ink: #ffc4ae;
         --radius: 22px;
       }
       * { box-sizing: border-box; }
@@ -43,7 +43,7 @@
         content: "";
         position: fixed;
         inset: 0;
-        background: radial-gradient(560px 320px at 50% -80px, rgba(229, 50, 45, 0.16), transparent 70%);
+        background: linear-gradient(180deg, transparent 420px, #7a0905 900px);
         pointer-events: none;
       }
       ::selection { background: var(--accent); color: #fff; }
@@ -52,7 +52,7 @@
         position: relative;
         max-width: 520px;
         margin: 0 auto;
-        padding: 28px 18px 48px;
+        padding: 0 18px 48px;
       }
       .topbar { display: flex; justify-content: flex-end; margin-bottom: 10px; }
       .share-btn {
@@ -73,23 +73,25 @@
       .share-btn svg { width: 16px; height: 16px; }
       .share-btn:hover, .share-btn:focus-visible { border-color: var(--accent); }
       .share-btn:active { transform: scale(0.97); }
-      .profile { text-align: center; padding: 10px 0 4px; }
+      .profile { text-align: center; padding: 0 0 4px; margin: 0 -18px; }
       .avatar {
-        width: 112px;
-        height: 112px;
-        border-radius: 50%;
+        width: 100%;
+        height: 520px;
+        max-height: 62vh;
         object-fit: cover;
-        border: 3px solid var(--line);
-        box-shadow: 0 0 0 6px rgba(229, 50, 45, 0.12), 0 18px 36px rgba(0,0,0,0.55);
+        object-position: center 30%;
+        display: block;
+        -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
+        mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
       }
       .name {
         font-family: "Anton", "Archivo", sans-serif;
-        font-size: 44px;
+        font-size: 64px; color:#ffb59d; letter-spacing:.01em;
         line-height: 1;
-        margin: 18px 0 0;
+        margin: -70px 0 0; position:relative;
         text-transform: lowercase;
       }
-      .name .x { color: var(--accent); }
+      .name .x { color: #ffb59d; }
       .tagline { margin: 8px 0 0; color: var(--ink-dim); font-size: 15px; font-weight: 500; }
       .socials {
         display: flex;
@@ -97,17 +99,8 @@
         gap: 22px;
         margin: 22px 0 6px;
       }
-      .socials a { background:var(--bg-raise); border:1px solid var(--line);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 48px;
-        height: 48px;
-        border-radius: 50%;
-        color: var(--ink);
-        text-decoration: none;
-      }
-      .socials svg { width: 30px; height: 30px; fill: currentColor; }
+      .socials a { display:inline-flex; align-items:center; justify-content:center; width:48px; height:48px; color:#ffb59d; text-decoration:none; }
+      .socials svg { width: 34px; height: 34px; fill: currentColor; }
       .socials a:hover, .socials a:focus-visible { color: var(--accent-ink); }
       .socials a:active { transform: scale(0.94); }
       .cards { display: grid; gap: 14px; margin-top: 24px; }
@@ -117,13 +110,13 @@
         gap: 14px;
         padding: 10px 14px 10px 10px;
         background: var(--bg-card);
-        border: 1px solid var(--line);
-        border-radius: var(--radius);
+        border: none;
+        border-radius: 16px;
         text-decoration: none;
         min-height: 76px;
         transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
       }
-      .card:hover, .card:focus-visible { border-color: var(--accent); background: #1d1d20; }
+      .card:hover, .card:focus-visible { background: #c02116; }
       .card:active { transform: scale(0.985); }
       .card img.art { border-radius:12px;
         width: 56px;
@@ -215,7 +208,7 @@
       </div>
 
       <header class="profile">
-        <img class="avatar" src="https://image-cdn-ak.spotifycdn.com/image/ab67616100005174cf0e9c0b2560685df172feba" alt="dxrival" width="112" height="112" />
+        <img class="avatar" src="https://image-cdn-ak.spotifycdn.com/image/ab67616100005174cf0e9c0b2560685df172feba" alt="dxrival" width="640" height="640" />
         <h1 class="name">d<span class="x">x</span>rival</h1>
         <p class="tagline">Independent alternative artist · Syracuse, NY</p>
       </header>
