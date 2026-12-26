@@ -76,7 +76,7 @@
       .profile { text-align: center; padding: 0 0 4px; margin: 0 -18px; }
       .avatar {
         width: 100%;
-        height: auto; aspect-ratio: 1320/960;
+        height: auto; aspect-ratio: 4/4.6;
         max-height: 62vh;
         object-fit: cover;
         object-position: center;
@@ -159,7 +159,7 @@
         margin-left: 8px;
         white-space: nowrap;
       }
-      .stores{display:flex;gap:8px;margin:-6px 4px 4px}.stores a{flex:1;text-align:center;padding:10px 2px;border:none;border-radius:12px;background:rgba(255,181,157,.16);color:#ffd9cc;text-decoration:none;font-size:13px;font-weight:700}.stores a:hover{border-color:var(--accent);color:var(--accent-ink)}
+      .stores{display:none;gap:8px;margin:-6px 4px 4px}.stores a{flex:1;text-align:center;padding:10px 2px;border:none;border-radius:12px;background:rgba(255,181,157,.16);color:#ffd9cc;text-decoration:none;font-size:13px;font-weight:700}.stores a:hover{border-color:var(--accent);color:var(--accent-ink)}
       footer { margin-top: 36px; text-align: center; color: var(--ink-faint); font-size: 13.5px; }
       footer a { color: var(--ink-dim); font-weight: 600; text-decoration: none; }
       footer a:hover { color: var(--accent-ink); }
@@ -184,6 +184,7 @@
       @media (prefers-reduced-motion: reduce) {
         .card, .share-btn, .toast { transition: none; }
       }
+    .stores.open{display:flex}
     </style>
   </head>
   <body>
@@ -300,6 +301,7 @@
 
     <script>
       (function () {
+        document.querySelectorAll(".cards .card[href]").forEach(function(c){var row=c.nextElementSibling;if(row&&row.classList.contains("stores")){c.addEventListener("click",function(e){e.preventDefault();document.querySelectorAll(".stores.open").forEach(function(r){if(r!==row)r.classList.remove("open")});row.classList.toggle("open");});}});
         var btn = document.getElementById("shareBtn");
         var toast = document.getElementById("toast");
         var toastTimer = null;
