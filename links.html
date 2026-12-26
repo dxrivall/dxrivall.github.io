@@ -76,9 +76,9 @@
       .profile { text-align: center; padding: 0 0 4px; margin: 0 -18px; }
       .avatar {
         width: 100%;
-        height: auto; aspect-ratio: 4/4.6;
+        height: auto; aspect-ratio: 1/1;
         max-height: 62vh;
-        object-fit: cover;
+        object-fit: contain; background:#1a0300;
         object-position: center;
         display: block;
         -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
@@ -88,7 +88,7 @@
         font-family: "Anton", "Archivo", sans-serif;
         font-size: 64px; color:#ffb59d; letter-spacing:.01em;
         line-height: 1;
-        margin: -70px 0 0; position:relative;
+        margin: -46px 0 0; position:relative;
         text-transform: lowercase;
       }
       .name .x { color: #ffb59d; }
@@ -122,7 +122,7 @@
         width: 56px;
         height: 56px;
         border-radius: 8px;
-        object-fit: cover;
+        object-fit: contain; background:#1a0300;
         flex: none;
         background: var(--bg-raise);
       }
@@ -139,7 +139,7 @@
         color: var(--accent-ink);
       }
       .card .tile svg { width: 26px; height: 26px; fill: currentColor; }
-      .card .meta { flex: 1; min-width: 0; text-align: center; }
+      .card .meta { flex:1; min-width:0; text-align:center; display:flex; flex-direction:column; align-items:center; } .card .title,.card .sub{display:block}
       .card .title { font-size: 17px; font-weight: 700; line-height: 1.25; }
       .card .sub { color: var(--ink-dim); font-size: 13.5px; margin-top: 2px; }
       .card .chev { color: var(--ink-faint); font-size: 20px; flex: none; line-height: 1; }
@@ -202,7 +202,7 @@
     </svg>
 
     <main class="page">
-      <div class="topbar"><a class="sub-btn" href="https://www.youtube.com/@dxrival?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+      <div class="topbar">
         <button class="share-btn" id="shareBtn" type="button" data-goatcounter-click="share">
           <svg aria-hidden="true"><use href="#i-share"/></svg aria-label="Share">
         </button>
@@ -237,7 +237,7 @@
           <img class="art" src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0235ac6661baf3381d116d2736" alt="Money To The Grave artwork" width="56" height="56" loading="lazy" />
           <span class="meta">
             <span class="title">Money To The Grave</span>
-            <span class="sub">Apple Music · dxrival</span>
+            <span class="sub">Single · dxrival</span>
           </span>
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </a>
@@ -247,7 +247,7 @@
           <img class="art" src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fd716c27ac5ebb3e551b1278" alt="High School Hate artwork" width="56" height="56" loading="lazy" />
           <span class="meta">
             <span class="title">High School Hate</span>
-            <span class="sub">feat. D.O. FLO &amp; JayCee · Spotify</span>
+            <span class="sub">feat. D.O. FLO &amp; JayCee · Single</span>
           </span>
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </a>
@@ -257,7 +257,7 @@
           <img class="art" src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02082b7a0ca8acae332708f3ff" alt="Famous Prayer artwork" width="56" height="56" loading="lazy" />
           <span class="meta">
             <span class="title">Famous Prayer</span>
-            <span class="sub">Single · Spotify</span>
+            <span class="sub">Single · dxrival</span>
           </span>
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </a>
@@ -267,7 +267,7 @@
           <img class="art" src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e207d33302a0cb3f7be6bf23" alt="315 artwork" width="56" height="56" loading="lazy" />
           <span class="meta">
             <span class="title">315 (unmixed2020)</span>
-            <span class="sub">Single · Spotify</span>
+            <span class="sub">Single · dxrival</span>
           </span>
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </a>
