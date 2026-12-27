@@ -159,7 +159,7 @@
         margin-left: 8px;
         white-space: nowrap;
       }
-      .stores{display:none;gap:8px;margin:-6px 4px 4px}.stores a{flex:1;text-align:center;padding:10px 2px;border:none;border-radius:12px;background:rgba(255,181,157,.16);color:#ffd9cc;text-decoration:none;font-size:13px;font-weight:700}.stores a:hover{border-color:var(--accent);color:var(--accent-ink)}
+      .stores{display:none;flex-direction:column;gap:8px;margin:-4px 4px 10px;padding:10px;background:rgba(0,0,0,.35);border:1px solid rgba(255,181,157,.35);border-radius:16px}.stores a{display:flex;align-items:center;gap:12px;padding:13px 16px;border-radius:12px;background:rgba(255,181,157,.14);color:#ffe9df;text-decoration:none;font-size:15px;font-weight:700}.stores a::after{content:"›";margin-left:auto;font-size:20px;opacity:.7}.stores a:hover{border-color:var(--accent);color:var(--accent-ink)}
       footer { margin-top: 36px; text-align: center; color: var(--ink-faint); font-size: 13.5px; }
       footer a { color: var(--ink-dim); font-weight: 600; text-decoration: none; }
       footer a:hover { color: var(--accent-ink); }
@@ -184,7 +184,7 @@
       @media (prefers-reduced-motion: reduce) {
         .card, .share-btn, .toast { transition: none; }
       }
-    .stores.open{display:flex}
+    .stores.open{display:flex;animation:drop .25s ease}@keyframes drop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
     </style>
   </head>
   <body>
@@ -272,15 +272,6 @@
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </a>
         <div class="stores"><a href="https://open.spotify.com/track/4smpg4qF1I4jDY53fcgj0K" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/album/315-unmixed2020-single/1705552484" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=dxrival+315" target="_blank" rel="noopener">YouTube</a><a href="https://soundcloud.com/search?q=dxrival%20315" target="_blank" rel="noopener">SoundCloud</a></div>
-
-        <a class="card" href="https://dxrival.myspreadshop.com" target="_blank" rel="noopener" data-goatcounter-click="card-merch">
-          <span class="tile"><svg aria-hidden="true"><use href="#i-shirt"/></svg></span>
-          <span class="meta">
-            <span class="title">Shop merch</span>
-            <span class="sub">dxrival.myspreadshop.com</span>
-          </span>
-          <span class="chev" aria-hidden="true">&rsaquo;</span>
-        </a>
 
         <div class="card soon" aria-label="Run On, coming early 2027">
           <span class="tile"><svg aria-hidden="true"><use href="#i-note"/></svg></span>
